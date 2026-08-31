@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "description": "⌥ Option-click any element in your dev server to open its source in your editor. Dev-only, works with Next.js 16 (Turbopack) + Vite on React 19.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/understand-deep-explore/click-element-to-code.git"
+  },
+  "homepage": "https://github.com/understand-deep-explore/click-element-to-code#readme",
+  "bugs": {
+    "url": "https://github.com/understand-deep-explore/click-element-to-code/issues"
+  },
   "type": "module",
   "sideEffects": false,
   "files": [

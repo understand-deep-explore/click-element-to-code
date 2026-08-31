@@ -19,9 +19,9 @@ line — then click to open that location in your editor:
 
 按住 **⌥ Option / Alt** 高亮元素并显示组件、文件与行号，点击即可在编辑器中打开对应位置：
 
-![Hover to inspect an element and see its component and source location](docs/click-element.jpg)
+![Hover to inspect an element and see its component and source location](https://raw.githubusercontent.com/understand-deep-explore/click-element-to-code/main/docs/click-element.jpg)
 
-![Open the exact source location in your editor](docs/jump-to-code.jpg)
+![Open the exact source location in your editor](https://raw.githubusercontent.com/understand-deep-explore/click-element-to-code/main/docs/jump-to-code.jpg)
 
 ---
 
