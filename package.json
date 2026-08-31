@@ -1,0 +1,54 @@
+{
+  "name": "click-element-to-code",
+  "version": "0.1.0",
+  "description": "⌥ Option-click any element in your dev server to open its source in your editor. Dev-only, works with Next.js 16 (Turbopack) + Vite on React 19.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "types"
+  ],
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./vite": {
+      "types": "./types/vite.d.ts",
+      "import": "./dist/vite.js"
+    },
+    "./route": {
+      "types": "./types/route.d.ts",
+      "import": "./dist/route.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "react",
+    "nextjs",
+    "vite",
+    "inspector",
+    "click-to-source",
+    "source-map",
+    "developer-tools"
+  ],
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.4.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0"
+  }
+}
